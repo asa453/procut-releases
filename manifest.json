@@ -1,7 +1,13 @@
 {
-  "version": "0.2.5",
-  "notes": "Sửa kéo tay nắm góc trên preview phóng to/thu nhỏ, xoay, di chuyển; tay nắm tràn khung được kẹp vào trong để luôn bấm được.",
-  "url": "https://github.com/asa453/procut-releases/releases/download/v0.2.5/update-0.2.5.zip",
-  "sha256": "0ae91dba395cf8682b5519f7fad3e0122bb212e3423f68a134362b504c2cb333",
-  "size": 4484730
+  "version": "0.2.6",
+  "notes": "Sửa vòng cài cập nhật: chờ app thoát hẳn, giải nén tạm, chép đè có thử lại, lỗi hiện rõ tiếng Việt.",
+  "parts": [
+    "update-0.2.6.part1.b64",
+    "update-0.2.6.part2.b64",
+    "update-0.2.6.part3.b64",
+    "update-0.2.6.part4.b64",
+    "update-0.2.6.part5.b64"
+  ],
+  "sha256": "3fe709677d01cc3788b9e02b38dc0dc1c00a6ea8505dd9644c63bdaa83b7c0f7",
+  "size": 4468734
 }
