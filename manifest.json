@@ -1,13 +1,13 @@
 {
-  "version": "0.2.4",
-  "notes": "Cap nhat trong app qua kho GitHub, goi nhe 6MB, yt-dlp kem deno",
+  "version": "0.2.5",
+  "notes": "Sửa kéo tay nắm góc trên preview phóng to/thu nhỏ, xoay, di chuyển; tay nắm tràn khung được kẹp vào trong để luôn bấm được.",
   "parts": [
-    "updates/v0.2.4/part-000.b64",
-    "updates/v0.2.4/part-001.b64",
-    "updates/v0.2.4/part-002.b64",
-    "updates/v0.2.4/part-003.b64",
-    "updates/v0.2.4/part-004.b64"
+    "update-0.2.5.part1.b64",
+    "update-0.2.5.part2.b64",
+    "update-0.2.5.part3.b64",
+    "update-0.2.5.part4.b64",
+    "update-0.2.5.part5.b64"
   ],
-  "sha256": "fceccb7b6b38130b9e9e02e50e0a5144ca09b3cd847ef7d98d5723e424778112",
-  "size": 6346690
+  "sha256": "ae8cad1b0fc0129fffec4f7d107ae0916452b9ee3dbb95c4469bef49bd27e2c2",
+  "size": 6360521
 }
