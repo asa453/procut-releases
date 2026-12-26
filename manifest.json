@@ -1,7 +1,13 @@
 {
-  "version": "0.2.3",
-  "notes": "Sua Ctrl+V dan URL, cookie yt-dlp theo Kaggle, Dang bam tu cai thu vien",
-  "url": "https://github.com/asa453/procut-releases/releases/download/v0.2.3/ProCut-0.2.3-win-x64-portable.zip",
-  "sha256": "cd0189d0a25b449c578b275d149fd715af7f080cc0c21e950b2c32c559125022",
-  "size": 368212771
+  "version": "0.2.4",
+  "notes": "Cap nhat trong app qua kho GitHub, goi nhe 6MB, yt-dlp kem deno",
+  "parts": [
+    "updates/v0.2.4/part-000.b64",
+    "updates/v0.2.4/part-001.b64",
+    "updates/v0.2.4/part-002.b64",
+    "updates/v0.2.4/part-003.b64",
+    "updates/v0.2.4/part-004.b64"
+  ],
+  "sha256": "fceccb7b6b38130b9e9e02e50e0a5144ca09b3cd847ef7d98d5723e424778112",
+  "size": 6346690
 }
